@@ -6,17 +6,17 @@ We track 300+ live mobile plans across 57 MNOs and MVNOs directly from official 
 
 ## Live Tools
 
-| Tool | What It Does | Links (US / Canada) |
+| Tool | What It Does | Links |
 | :--- | :--- | :--- |
-| **Plan Matrix & Value Map** | Compare all US and Canadian plans by real after-tax cost (ZIP tax calculator), multi-line discounts, QCI priority data, hotspot caps, and throttle speeds. | **US:** [cellularindex.com](https://cellularindex.com)<br>**CA:** [cellularindex.com/ca](https://cellularindex.com/ca/) |
-| **Plan Finder** | Interactive wizard to match your lines, monthly data, hotspot, and host network requirements to the lowest-cost qualifying plans. | **US:** [cellularindex.com/plan-finder](https://cellularindex.com/plan-finder)<br>**CA:** [cellularindex.com/ca/plan-finder](https://cellularindex.com/ca/plan-finder) |
-| **Best Plans (Pareto Picks)** | Math-filtered top plans by network, budget, and hotspot needs across nationwide host networks. | **US:** [cellularindex.com/best-plans](https://cellularindex.com/best-plans)<br>**CA:** [cellularindex.com/ca/best-plans](https://cellularindex.com/ca/best-plans) |
-| **Free eSIM Trials & Guarantees** | Verified carrier network trials and money-back guarantees so you can test local towers before switching. | **US:** [cellularindex.com/trials](https://cellularindex.com/trials)<br>**CA:** [cellularindex.com/ca/trials](https://cellularindex.com/ca/trials) |
-| **Comparison Hub** | Side-by-side head-to-head carrier matchups covering real pricing, priority data, hotspot limits, and throttling. | **US:** [cellularindex.com/compare](https://cellularindex.com/compare)<br>**CA:** [cellularindex.com/ca/compare](https://cellularindex.com/ca/compare) |
-| **Carrier Hub** | Browse full plan lineups, host networks, and verified specifications for all 37 US and 20 Canadian carriers. | **US:** [cellularindex.com/carriers](https://cellularindex.com/carriers)<br>**CA:** [cellularindex.com/ca/carriers](https://cellularindex.com/ca/carriers) |
-| **Plan Change Log** | Timestamped history of carrier price hikes, retired plans, and spec changes. | **US:** [cellularindex.com/updates](https://cellularindex.com/updates)<br>**CA:** [cellularindex.com/ca/updates](https://cellularindex.com/ca/updates) |
-| **Quick Start Guide** | 4-step walkthrough for choosing a plan without overpaying. | **US:** [cellularindex.com/quick-start](https://cellularindex.com/quick-start)<br>**CA:** [cellularindex.com/ca/quick-start](https://cellularindex.com/ca/quick-start) |
-| **MySignalMap (Coverage)** | Multi-location 4G LTE & 5G NR signal comparison (Outdoor and In-Vehicle), backed by FCC BDC Mobile H3 filings (US) and ISED NBD (Canada). | **US:** [mysignalmap.com](https://mysignalmap.com)<br>**CA:** [mysignalmap.com/ca](https://mysignalmap.com/ca/) |
+| **Plan Matrix & Value Map** | Compare all US and Canadian plans by real after-tax cost (ZIP tax calculator), multi-line discounts, QCI priority data, hotspot caps, and throttle speeds. | [US&nbsp;Matrix](https://cellularindex.com)<br>[Canada&nbsp;Matrix](https://cellularindex.com/ca/) |
+| **Plan Finder** | Interactive wizard to match your lines, monthly data, hotspot, and host network requirements to the lowest-cost qualifying plans. | [US&nbsp;Plan&nbsp;Finder](https://cellularindex.com/plan-finder)<br>[Canada&nbsp;Plan&nbsp;Finder](https://cellularindex.com/ca/plan-finder) |
+| **Best Plans (Pareto Picks)** | Math-filtered top plans by network, budget, and hotspot needs across nationwide host networks. | [US&nbsp;Best&nbsp;Plans](https://cellularindex.com/best-plans)<br>[Canada&nbsp;Best&nbsp;Plans](https://cellularindex.com/ca/best-plans) |
+| **Free eSIM Trials & Guarantees** | Verified carrier network trials and money-back guarantees so you can test local towers before switching. | [US&nbsp;Free&nbsp;Trials](https://cellularindex.com/trials)<br>[Canada&nbsp;Free&nbsp;Trials](https://cellularindex.com/ca/trials) |
+| **Comparison Hub** | Side-by-side head-to-head carrier matchups covering real pricing, priority data, hotspot limits, and throttling. | [US&nbsp;Comparisons](https://cellularindex.com/compare)<br>[Canada&nbsp;Comparisons](https://cellularindex.com/ca/compare) |
+| **Carrier Hub** | Browse full plan lineups, host networks, and verified specifications for all 37 US and 20 Canadian carriers. | [US&nbsp;Carriers](https://cellularindex.com/carriers)<br>[Canada&nbsp;Carriers](https://cellularindex.com/ca/carriers) |
+| **Plan Change Log** | Timestamped history of carrier price hikes, retired plans, and spec changes. | [US&nbsp;Updates](https://cellularindex.com/updates)<br>[Canada&nbsp;Updates](https://cellularindex.com/ca/updates) |
+| **Quick Start Guide** | 4-step walkthrough for choosing a plan without overpaying. | [US&nbsp;Quick&nbsp;Start](https://cellularindex.com/quick-start)<br>[Canada&nbsp;Quick&nbsp;Start](https://cellularindex.com/ca/quick-start) |
+| **MySignalMap (Coverage)** | Multi-location 4G LTE & 5G NR signal comparison (Outdoor and In-Vehicle), backed by FCC BDC Mobile H3 filings (US) and ISED NBD (Canada). | [US&nbsp;Coverage](https://mysignalmap.com)<br>[Canada&nbsp;Coverage](https://mysignalmap.com/ca/) |
 
 ## Open Reference Datasets
 
