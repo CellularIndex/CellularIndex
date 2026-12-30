@@ -21,6 +21,7 @@ We track 300+ live mobile plans across 57 MNOs and MVNOs directly from official 
 ## Open Reference Datasets
 
 - **[us-canada-mvno-registry](https://github.com/CellularIndex/us-canada-mvno-registry):** Open JSON & CSV registry of all 57 US and Canadian mobile carriers and MVNOs, including corporate ownership, host networks, priority tiers, and verified FCC Form 499 Filer IDs (CC BY 4.0).
+- **[us-canada-cellular-bands](https://github.com/CellularIndex/us-canada-cellular-bands):** Open JSON & CSV reference of US and Canadian 4G LTE / 5G NR frequency bands, Bell-TELUS-SaskTel RAN tower sharing, Canadian provisioned speed governors, and VoLTE BYOD compatibility notes (CC BY 4.0).
 
 ## US Host Network & MVNO Quick Reference
 
